@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "An empty selected subset has probability one, and a singleton has probability one. The formula gives one in both cases.",
+      "clause": "source-claim",
+      "conclusion": "An edge occurs exactly for a low-class position before a high-class position. The independent restrictions put all high-class labels first, with one permitted cutoff per possible number of high labels.",
+      "definitions": "The rank puts the false class first and reverses index order within each class. The edge test requires increasing index and increasing rank with no intermediate index-rank point.",
+      "dependencies": "The ratio uses Mathlib finite type cardinality, finite-set filters with classical decidability, plus division and real powers.",
+      "hypotheses": "Every Boolean assignment is sampled uniformly, so the bits are independent and equally likely. The same selected positions are used throughout.",
+      "nonvacuity": "For two selected positions there are four equally likely label pairs and one low-then-high pair contributes an edge, giving probability three quarters.",
+      "quantifiers": "For each natural number of positions and each finite subset of those positions, the equality is for that fixed subset over the full Boolean sample space.",
+      "scope_and_credit": "This is Tomon's page three Lemma 3 for the actual permutation cover graph and its exact probability.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e94a6c25f67fe506ec1bb40ae998470af3c625d5c4b02811dbb627d3be22a724",
+  "repository": "lean4human/L4H-20261212-175929-BD7D-TomonSingleSliceProbability",
+  "reviewer_operation": "site-review-88lrBpUPZwHYNc5iwZqSZANDVe4uLjtzw6v94sAUdwI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "For each natural number of positions and each finite subset of those positions, the equality is for that fixed subset over the full Boolean sample space. The rank puts the false class first and reverses index order within each class. The edge test requires increasing index and increasing rank with no intermediate index-rank point. Every Boolean assignment is sampled uniformly, so the bits are independent and equally likely. The same selected positions are used throughout. An edge occurs exactly for a low-class position before a high-class position. The independent restrictions put all high-class labels first, with one permitted cutoff per possible number of high labels. An empty selected subset has probability one, and a singleton has probability one. The formula gives one in both cases. For two selected positions there are four equally likely label pairs and one low-then-high pair contributes an edge, giving probability three quarters. The ratio uses Mathlib finite type cardinality, finite-set filters with classical decidability, plus division and real powers. This is Tomon's page three Lemma 3 for the actual permutation cover graph and its exact probability.",
+  "source_digest": "29358678c4c6e411e42dd9b88ad50ad3eae860324093e596ffdc36bcb36f8313",
+  "target_id": "proposition"
+}

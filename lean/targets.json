@@ -24,6 +24,30 @@
           "value": "这个单切片的精确概率用于下一步的条件概率估计。"
         }
       },
+      "review": {
+        "boundary_cases": "An empty selected set has probability one. A singleton has probability one. The formula also covers an empty ambient set.",
+        "correspondence": {
+          "conclusion": "Label each of $m$ positions independently with one of two equally likely labels. Put the first label below the second in value, with decreasing values inside each label class. For a fixed position subset $I$, the probability that $I$ is independent in the permutation cover graph is $(|I|+1)2^{-|I|}$.",
+          "correspondence": "NoiseRank ranks the entire first class below the second and counts later positions in each class, making the values strictly decreasing within a class. UniformProbability divides the number of satisfying assignments by the total.",
+          "definitions": "Sample uniformly from all Boolean assignments to the ordered positions. Interpret the false class as the first class in the paper.",
+          "hypotheses": "The finite domains and any asymptotic or level conditions are bound explicitly.",
+          "reviewer": "site-review-88lrBpUPZwHYNc5iwZqSZANDVe4uLjtzw6v94sAUdwI",
+          "scope": "The finite word count gives one cutoff for every permitted restricted labeling. The exact target also retains the map to the permutation cover graph and the probability.",
+          "source_statement": "The quotation is from Section 2, Lemma 3, page 3 of the fixed edition."
+        },
+        "dependencies": "The frozen file uses Mathlib, real arithmetic, finite functions and natural-number counts.",
+        "domains": "Sample uniformly from all Boolean assignments to the ordered positions. Interpret the false class as the first class in the paper.",
+        "evidence": {
+          "audit_sha256": "26cc958dd7b0caf65797f24423380f69b9c8433e83682ae55bfe0c66201694a0",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e94a6c25f67fe506ec1bb40ae998470af3c625d5c4b02811dbb627d3be22a724"
+        },
+        "nonvacuity": "Finite label spaces include explicit points and permutations at each order. Uniform samples consist of all finite Boolean tables, including each constant table.",
+        "preparer": "site-publication-b439a0c86da6c23bb0f3d83abfbbff0b3749e4ce",
+        "reviewer": "site-review-88lrBpUPZwHYNc5iwZqSZANDVe4uLjtzw6v94sAUdwI",
+        "source_sha256": "29358678c4c6e411e42dd9b88ad50ad3eae860324093e596ffdc36bcb36f8313",
+        "target_digest": "ee48ba05bb93084f01b5a4377894574ae23af19ade9ff6adbe91a7622afb5a41"
+      },
       "source": {
         "authors": [
           "István Tomon"
@@ -34,7 +58,7 @@
         "revision": "b439a0c86da6c23bb0f3d83abfbbff0b3749e4ce",
         "sha256": "29358678c4c6e411e42dd9b88ad50ad3eae860324093e596ffdc36bcb36f8313"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ee48ba05bb93084f01b5a4377894574ae23af19ade9ff6adbe91a7622afb5a41"
     }
   }
